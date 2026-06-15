@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: open-webui
+    runtime: docker
+    region: singapore
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: WEBUI_SECRET_KEY
+        generateValue: true
+      - key: DATA_DIR
+        value: /app/backend/data

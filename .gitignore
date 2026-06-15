@@ -1,0 +1,10 @@
+# 忽略 node_modules 和其他不必要的文件
+node_modules/
+.DS_Store
+*.log
+.env
+.env.local
+
+# 忽略数据目录
+data/
+backend/data/
